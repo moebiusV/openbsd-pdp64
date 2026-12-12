@@ -11,3 +11,8 @@ exclude:
   - patches
   - openbsd
   - BASE
+theme: jekyll-theme-cayman
+show_downloads: false
+markdown: kramdown
+kramdown:
+  parse_block_html: true
